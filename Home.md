@@ -1,1 +1,1 @@
-Welcome to the mrtibbets.github.io wiki!
+Welcome to the mrtibbets.github.io wiki.
